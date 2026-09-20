@@ -1,49 +1,49 @@
 # Vendor Data Analysis (SQL + Python)
 
-This project focuses on **vendor data analysis** using **Python** and **SQL**.  
-It includes exploratory data analysis (EDA), data cleaning, and summary reports such as vendor-level sales, freight cost, and other business metrics.
+This project focuses on analyzing **vendor performance data using Python and SQL**. It includes data cleaning, exploratory data analysis (EDA), SQL-based data processing, and vendor-level performance reporting.
+
+The analysis covers metrics such as **sales, purchase quantities, freight costs, profit margins, and vendor performance** to identify useful business insights from the data.
 
 ---
 
 ## 📂 Data Source
 
-All datasets used in this project are stored in the following Google Drive folder:
+The datasets used in this project are available in the following Google Drive folder:
 
-🔗 **Data Folder:**  
+🔗 **Data Folder:**
 https://drive.google.com/drive/folders/1fg1H0zXwuXMl-dmhVA1m68BPKuYmQpWl?usp=drive_link
 
-> ⚠️ Make sure you have access to this Drive folder. If you share this repository publicly, check that you are not exposing any sensitive data.
+> ⚠️ Make sure you have access to the folder before running the project.
 
 ---
 
 ## 🧾 Files Included
 
-- `EDA.ipynb` – Jupyter notebook containing exploratory data analysis on vendor data.
-- `ingestion_db.py` – Script to ingest raw data into a SQLite database.
-- `get_vendor_summary.py` – Script to create vendor summary tables using SQL queries.
-- `logs/` – Folder for log files generated during data processing.
-- Additional scripts and outputs may be added as the project grows.
-
-*(If file names are different in your repo, update this section accordingly.)*
+* `EDA.ipynb` – Exploratory data analysis and visualization of vendor data.
+* `ingestion_db.py` – Loads raw data into a SQLite database.
+* `get_vendor_summary.py` – Uses SQL queries to generate vendor-level summary data.
+* `logs/` – Stores logs generated during data processing.
+* Additional analysis files and outputs may be added as the project develops.
 
 ---
 
 ## 🛠️ Tech Stack
 
-- **Language:** Python  
-- **Database:** SQLite / SQL  
-- **Python Libraries (examples):**
-  - `pandas` – data manipulation and analysis  
-  - `numpy` – numerical operations  
-  - `matplotlib` / `seaborn` – data visualisation  
-  - `sqlite3` – interacting with SQLite database  
-  - `logging` – logging pipeline steps and errors  
+* **Python**
+* **SQL / SQLite**
+* **Pandas** – Data cleaning and analysis
+* **NumPy** – Numerical operations
+* **Matplotlib & Seaborn** – Data visualization
+* **SQLite3** – Database operations
+* **Jupyter Notebook** – Analysis and exploration
 
 ---
 
-## 🚀 How to Use This Project
+## 🔍 Key Work
 
-### 1️⃣ Clone the repository
-
-```bash
-
+* Cleaned and prepared raw vendor datasets for analysis.
+* Performed **EDA** to understand vendor sales and operational performance.
+* Used **SQL queries** to aggregate and summarize vendor-level data.
+* Analyzed **sales, freight costs, purchase quantities, and profitability-related metrics**.
+* Built reusable Python scripts for **data ingestion and vendor summary generation**.
+* Used visualizations to identify trends and differences across vendors.
